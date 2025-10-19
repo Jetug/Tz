@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+package com.nukateam.tz.protobuf;
+
+option java_package = "com.nukateam.tz.protobuf";
+
+message Message {
+  string text = 1;
+}
